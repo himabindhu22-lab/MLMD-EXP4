@@ -57,7 +57,7 @@ param_grids={
   "KNN":{
     "model__n_neighbors":[3,5,7,9],
     "model__weights":["uniform","distance"]
-  }
+  },
   "Decision Tree":{
   "model__max__depth":[None,3,5,10],
   "model__min-samples_split":[2,5,10]
@@ -66,7 +66,7 @@ param_grids={
   "model__n_estimators":[100,200],
   "model__max_depth":[None,5,10],
   "model__min_samples_split":[2,5]
-}
+},
 "SVM":{
   "model__C":[0.1,1,10],
   "model__kernal":["linear","rbf"],
