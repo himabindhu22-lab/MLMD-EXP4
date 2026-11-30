@@ -56,7 +56,7 @@ param_grids={
   },
   "KNN":{
     "model__n_neighbors":[3,5,7,9],
-    'model__weights":["uniform","distance"]
+    "model__weights":["uniform","distance"]
   }
   "Decision Tree":{
   "model__max__depth":[None,3,5,10],
