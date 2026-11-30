@@ -32,7 +32,7 @@ jobs:
       python -m pip install pandas numpy scikit-learn joblib pytest
         
    - name: Execute Model Training
-       run:python train.py
+     run: python train.py
 
    - name: Execute Model Tests
      run: pytest -v test_model.py
@@ -40,7 +40,7 @@ jobs:
      run: python predict.py
    - name: Upload Trained Model
      uses: actions/upload-artifact@v4
-     with:
+      with:
         name:trained-ml-model
         path:best_models.joblib
  
