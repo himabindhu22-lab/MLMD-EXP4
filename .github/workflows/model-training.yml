@@ -19,7 +19,7 @@ jobs:
       echo "Files in repository root:"
       ls -la
       echo "Searching for test_model.py:"
-      find. -name "test_model.py"
+      find . -name "test_model.py"
    - name: Checkout Repository Code
      uses: actions/checkout@v4
    - name: Set up Pyhton
@@ -34,11 +34,3 @@ jobs:
      run: python train.py
    - name: Execute Model Tests   
      run: pytest -v test_model.py
-   - name: Execute Model Inference
-     run: python predict.py
-   - name: Upload Trained Model
-     uses: actions/upload-artifact@v4
-     with:
-      name: trained-ml-model
-      path: best_models.joblib
- 
