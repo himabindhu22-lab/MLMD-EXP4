@@ -34,13 +34,14 @@ jobs:
   - name: Execute Model Training
     run: python train.py
 
-  - name: Execute Model Tests
+  - name: Execute Model Tests   
     run: pytest -v test_model.py
   - name: Execute Model Inference
     run: python predict.py
   - name: Upload Trained Model
-    uses: actions/upload-artifact@v4
+    uses: 
+  actions/upload-artifact@v4
      with:
       name:trained-ml-model
-      path:best_models.joblib
+      path:best_model.pkl
  
